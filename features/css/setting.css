@@ -1,0 +1,46 @@
+@font-face {
+    font-family: Manrope;
+    src: url('../font/Manrope-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 800;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #1c1e53;
+    --yellow: #fcd980;
+    --pale: #f4f6fc;
+    --purple: #2405f2;
+    --text: #282938;
+    --muted: #6b6b75;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+ font-family: "Manrope", Arial, sans-serif;
+    color: var(--text);
+    background: #fff;
+    font-size: 14px;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+  width: min(100% - 96px, 1150px);
+  margin: 0 auto;
+}

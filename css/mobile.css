@@ -1,0 +1,355 @@
+/* MOBILE: 0 - 576px */
+/* MOBILE: 0 - 576px */
+@media (max-width:576px) {
+    .container {
+        width: 90%;
+    }
+
+    .header {
+        padding: 18px 0;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-menu {
+        left: -5.55%;
+        width: 111.1%;
+        top: calc(100% + 18px);
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .building {
+        font-size: 30px;
+        margin-bottom: 18px;
+    }
+
+    .hero-text p {
+        font-size: 12px;
+        margin: 0 auto 25px;
+    }
+
+    .hero-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .yellow-btn {
+        padding: 13px 22px;
+    }
+
+    .work-section {
+        padding: 50px 0;
+    }
+
+    .work-content {
+        gap: 35px;
+    }
+
+    .work-intro .how {
+        font-size: 26px;
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .work-grid img {
+        width: 45px;
+        margin-bottom: 12px;
+    }
+
+    .work-item .hh3 {
+        font-size: 25px;
+        line-height: 1.4;
+    }
+
+    .work-item p {
+        max-width: 100%;
+    }
+
+    .projects-section,
+    .features-section,
+    .testimonials-section,
+    .faq-section {
+        padding: 50px 0;
+    }
+
+    .section-title {
+        margin-bottom: 25px;
+        align-items: flex-start;
+    }
+
+    .section-title h2 {
+        font-size: 24px;
+    }
+
+    .section-title a {
+        font-size: 11px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 15px
+    }
+
+    .project-main {
+        height: 330px;
+    }
+
+    .project-side {
+        gap: 15px;
+    }
+
+    .project-small {
+        height: 240px;
+    }
+
+    .project-overlay {
+        opacity: 1;
+        padding: 20px;
+        background: linear-gradient(0deg, rgba(28, 30, 83, .95), rgba(28, 30, 83, .08));
+    }
+
+    .project-main .project-overlay {
+        width: 100%;
+    }
+
+    .project-overlay h3 {
+        font-size: 17px;
+        max-width: 100%;
+    }
+
+    .project-small .project-overlay h3 {
+        font-size: 15px;
+    }
+
+    .project-overlay p {
+        font-size: 11px;
+        max-width: 100%;
+    }
+
+    .features-heading {
+        margin-bottom: 30px;
+    }
+
+    .features-heading .hh2 {
+        font-size: 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .feature-card {
+        padding: 25px;
+    }
+
+    .testimonial-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .testimonial-intro,
+    .testimonial-slider {
+        width: 100%;
+    }
+
+    .testimonial-intro h2 {
+        font-size: 25px;
+        max-width: 100%;
+    }
+
+    .testimonial-intro p {
+        max-width: 100%;
+    }
+
+    .testimonial-slider {
+        padding-bottom: 60px;
+    }
+
+    .testimonial-slide h3 {
+        font-size: 17px;
+        line-height: 1.7;
+        margin-bottom: 22px;
+    }
+
+    .arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 21px;
+    }
+
+    .slider-arrows {
+        gap: 8px;
+    }
+
+    .faq-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .faq-intro {
+        width: 100%;
+    }
+
+    .faq-intro .titl {
+        font-size: 25px;
+    }
+
+    .faq-list {
+        width: 100%;
+    }
+
+    .faq-list details {
+        padding: 17px 0;
+    }
+
+    .faq-list summary {
+        font-size: 12px;
+        gap: 12px;
+    }
+
+    .faq-number {
+        font-size: 12px;
+    }
+
+    .faq-list details p {
+        margin: 12px 25px 0 30px;
+    }
+
+    .blog-section:has(.blog-wrapper) {
+        padding: 50px 0;
+    }
+
+    .blog-wrapper {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .blog-image {
+        min-height: 350px;
+        padding: 35px 25px;
+    }
+
+    .blog-content .hhh1 {
+        font-size: 34px;
+    }
+
+    .inquiry-box {
+        padding: 35px 25px;
+    }
+
+    .inquiry-box .fo {
+        font-size: 27px;
+    }
+
+    .inquiry-description {
+        font-size: 12px;
+    }
+
+    .inquiry-form {
+        gap: 14px;
+    }
+
+    .inquiry-form input {
+        padding: 14px;
+    }
+
+    .inquiry-form button {
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    .contact-link {
+        font-size: 13px;
+    }
+
+    .blog-section:not(:has(.blog-wrapper)) {
+        padding: 50px 0;
+    }
+
+    .blog-section .our {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .blog-card:last-child {
+        grid-column: auto;
+        max-width: 100%;
+    }
+
+    .blog-card img {
+        height: 220px;
+    }
+
+    .blog-card .how {
+        font-size: 16px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-top: 45px;
+        padding-bottom: 40px;
+    }
+
+    .footer-talk .talk {
+        font-size: 26px;
+    }
+
+    .footer-about .logo {
+        font-size: 26px;
+    }
+
+    .footer-about p,
+    .footer-talk p {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 18px;
+        width: 100%;
+        padding: 18px;
+    }
+
+    .footer-bottom {
+        padding: 22px 0;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .footer-bottom nav {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+}

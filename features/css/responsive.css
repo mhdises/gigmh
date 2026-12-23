@@ -1,0 +1,334 @@
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 1000px) {
+  .container {
+    width: calc(100% - 64px);
+  }
+
+  .navbar {
+    width: calc(100% - 64px);
+  }
+
+  .nav-menu {
+    gap: 18px;
+  }
+
+  .hero-content {
+    gap: 30px;
+  }
+
+  .hero-text,
+  .hero-image {
+    min-width: 0;
+  }
+
+  .hero-text .building {
+    font-size: clamp(30px, 4vw, 44px);
+  }
+
+  .stats-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px 35px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .feature-row {
+    gap: 35px;
+  }
+
+  .faq-content {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: calc(100% - 40px);
+  }
+
+  .header {
+    position: relative;
+    z-index: 20;
+  }
+
+  .navbar {
+    width: calc(100% - 40px);
+    min-height: 75px;
+    position: relative;
+  }
+
+  #menu-toggle {
+    display: block;
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 30;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 26px;
+    height: 2px;
+    background: #fff;
+    transition: .25s;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -20px;
+    right: -20px;
+    width: auto;
+    padding: 22px 20px;
+    background: var(--navy);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    z-index: 25;
+  }
+
+  .nav-menu a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  #menu-toggle:checked~.nav-menu {
+    display: flex;
+  }
+
+  #menu-toggle:checked+.hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  #menu-toggle:checked+.hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  #menu-toggle:checked+.hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .hero {
+    padding: 55px 0;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 35px;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .hero-text .building {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  .hero-text p {
+    max-width: 100%;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-image img {
+    display: block;
+    width: 100%;
+  }
+
+  .stats-row {
+    padding: 35px 20px;
+    gap: 22px;
+  }
+
+  .stat {
+    min-width: 120px;
+  }
+
+  .logo-word svg {
+    max-width: 110px;
+    height: auto;
+  }
+
+  .benefits-section {
+    padding: 55px 0;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .benefit-card {
+    padding: 25px;
+  }
+
+  .feature-row,
+  .feature-row:nth-child(even) {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 45px 0;
+  }
+
+  .feature-row>*,
+  .feature-copy {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .feature-row img {
+    display: block;
+    width: 100%;
+  }
+
+  .feature-copy div {
+    font-size: clamp(25px, 7vw, 34px);
+  }
+
+  .feature-band {
+    padding: 45px 20px;
+  }
+
+  .feature-band .feature-row {
+    flex-direction: column;
+  }
+
+  .faq-section {
+    padding: 55px 0 25px;
+  }
+
+  .faq-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .faq-intro {
+    width: 100%;
+  }
+
+  .faq-intro .titl {
+    font-size: 26px;
+  }
+
+  .faq-list {
+    width: 100%;
+  }
+
+  .faq-list summary {
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .faq-list details p {
+    margin-left: 35px;
+  }
+
+  .footer .footer-top {
+    width: calc(100% - 40px);
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px 0;
+  }
+
+  .footer-about p {
+    margin: 18px 0 22px;
+  }
+
+  .footer-talk .talk {
+    font-size: 27px;
+  }
+
+  .footer-talk p {
+    font-size: 12px;
+  }
+
+  .social-links {
+    margin-top: 18px;
+  }
+
+  .contact-info {
+    width: 100%;
+    gap: 16px;
+    padding: 17px;
+  }
+
+  .footer .footer-bottom {
+    padding: 18px 0;
+  }
+
+  .footer .footer-bottom-content {
+    width: calc(100% - 40px);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .footer-bottom nav {
+    justify-content: flex-start;
+    gap: 12px 18px;
+  }
+}
+
+@media (max-width: 400px) {
+
+  .container,
+  .navbar {
+    width: calc(100% - 32px);
+  }
+
+  .footer .footer-top,
+  .footer .footer-bottom-content {
+    width: calc(100% - 32px);
+  }
+
+  .contact-info {
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .footer-talk .talk {
+    font-size: 25px;
+  }
+
+  .footer-bottom nav {
+    gap: 12px 15px;
+  }
+
+  .footer-bottom nav a {
+    font-size: 11px;
+  }
+}

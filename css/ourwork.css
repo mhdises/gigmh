@@ -1,0 +1,116 @@
+.projects-section {
+    padding: 90px 0;
+    font-family: Manrope, sans-serif;
+    background-color: #fff;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--text);
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+}
+
+.section-title a {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.section-title a:hover {
+    color: var(--purple);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 25px;
+}
+
+.project-main,
+.project-small {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.project-main {
+    height: 600px;
+}
+
+.project-main img,
+.project-small img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s;
+}
+
+.project-main:hover img,
+.project-small:hover img {
+    transform: scale(1.03);
+}
+
+.project-side {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 0;
+}
+
+.project-small {
+    height: calc((600px - 25px)/2);
+}
+
+.project-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(28, 30, 83, .95), rgba(28, 30, 83, .2));
+    color: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    opacity: 0;
+    transition: .4s;
+}
+
+.project-main .project-overlay {
+    width: 65%;
+}
+
+.project-small .project-overlay {
+    padding: 20px;
+}
+
+.project-main:hover .project-overlay,
+.project-small:hover .project-overlay {
+    opacity: 1;
+}
+
+.project-overlay h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    max-width: 250px;
+}
+
+.project-small .project-overlay h3 {
+    font-size: 15px;
+}
+
+.project-overlay p {
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    max-width: 250px;
+}
+
+.project-overlay a {
+    color: var(--yellow);
+    font-size: 13px;
+}

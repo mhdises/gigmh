@@ -1,0 +1,55 @@
+.process-section {
+  padding-top: 90px;
+  padding-bottom: 100px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  line-height: 1.3;
+  margin-bottom: 55px;
+  letter-spacing: -.7px;
+  font-weight: bold;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+}
+
+.process-item {
+  position: relative;
+  padding-top: 27px;
+}
+
+.process-item::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 18px;
+  width: calc(100% - 18px);
+  border-top: 1px dashed #c9c9d4;
+}
+
+.process-dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 17px;
+  height: 17px;
+  background: var(--purple);
+  border-radius: 50%;
+}
+
+.process-item .hh3{
+  font-size: 17px;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.process-item p {
+  color: var(--muted);
+  font-size: 13px;
+  width: 200px;
+}

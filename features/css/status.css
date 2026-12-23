@@ -1,0 +1,32 @@
+.stats-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    
+    padding: 45px 45px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat strong {
+    font-size: 28px;
+    line-height: 1.2;
+    color: var(--text);
+}
+
+.stat span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.logo-word {
+    color: #555665;
+    font-size: 14px;
+    font-weight: 800;
+    white-space: nowrap;
+}

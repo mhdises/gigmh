@@ -1,0 +1,35 @@
+.feature-band {
+background-color: #F4F6FC;
+font-family: manrope;
+}
+.feature-band small{
+        font-size: 11px;
+    color: #111;
+    display: block;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.feature-band div{
+        font-size: 27px;
+    line-height: 1.35;
+    letter-spacing: -.5px;
+    margin-bottom: 14px;
+    max-width: 470px;
+    width: 368px;
+    font-weight: bold;}
+    .feature-band p{
+           color: #777;
+    font-size: 11px;
+    margin: 0;
+    width: 300px;
+    max-width: 470px;
+    }
+.feature-band .feature-row {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.feature-band.warm {
+    background: #fffaf0;
+}
